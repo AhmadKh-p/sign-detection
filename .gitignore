@@ -1,0 +1,20 @@
+# virtual env
+venv/
+.venv/
+venv
+*venv
+# python
+__pycache__/
+*.pyc
+
+# torch / models
+*.pt
+*.pth
+
+# datasets / runs
+datasets/
+runs/
+
+# IDE
+.vscode/
+.idea/
