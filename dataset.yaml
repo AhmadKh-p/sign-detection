@@ -1,0 +1,11 @@
+path: /content
+
+train: data/train/images
+val: data/val/images
+
+names:
+  0: Man
+  1: bashe
+  2: bayad
+  3: khoone
+  4: raftan
